@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Maui_Basic_Login.MainPage"
+             BackgroundColor="White">
+
+    <VerticalStackLayout Padding="30" Spacing="15">
+
+        <!-- Your Name at the top -->
+        <Label Text="Rico"
+               FontSize="30"
+               HorizontalOptions="Center"
+               VerticalOptions="Center" />
+
+        <!-- Login Screen Title -->
+        <Label Text="Login Screen"
+               FontSize="22"
+               FontAttributes="Bold,Italic"
+               HorizontalOptions="Center" />
+
+        <!-- User Name Field -->
+        <Label Text="User Name" FontSize="16" />
+        <Entry x:Name="txtUserName"
+           Placeholder="Enter User Name"
+           Keyboard="Text"
+           IsPassword="False"
+           TextColor="Black"
+           FontSize="18"
+           HeightRequest="45" />
+        <!-- Password Field -->
+        <Label Text="Password" FontSize="16" />
+        <Entry x:Name="txtPassword"
+       Placeholder="Enter Password"
+       IsPassword="True"
+       TextColor="Black" />
+
+
+        <!-- Buttons Layout -->
+        <Grid ColumnSpacing="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- Login Button -->
+            <Button Text="Login"
+                    Grid.Column="0"
+                    Clicked="OnLoginClicked" />
+
+            <!-- Cancel Button -->
+            <Button Text="Cancel"
+                    Grid.Column="1"
+                    Clicked="OnCancelClicked" />
+        </Grid>
+
+        <!-- Output Message -->
+        <Label x:Name="lblMessage"
+               FontSize="18"
+               HorizontalOptions="Center"
+               TextColor="Red"
+               Margin="0,15,0,0" />
+
+    </VerticalStackLayout>
+</ContentPage>
